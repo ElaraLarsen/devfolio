@@ -11,3 +11,5 @@ https://ElaraLarsen.github.io/devfolio/
 
 ## Built with
 HTML, CSS (Flexbox, Grid, media queries)
+
+Deployed and verified on GitHub Pages.
